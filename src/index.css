@@ -1,0 +1,19 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+:root {
+    --corBackground: #623820;
+    --corPrincipal: #657047;
+    --alturaRodape: 87px;
+    --font-family: "Be Vietnam Pro", sans-serif;
+    --fontComplementar: "Abel", sans-serif;
+}
+
+
+
+body {
+    background-color: #FEF8E9;
+}
